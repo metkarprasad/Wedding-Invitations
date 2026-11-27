@@ -1,0 +1,46 @@
+/* Template 4: Maharashtrian Heritage Wedding — Royal Red, Maroon, Antique Gold, Saffron & Ivory */
+
+.heritage-canvas {
+  background-color: #2c050a;
+  color: #faf3e4;
+}
+
+.heritage-ivory-paper {
+  background-color: #faf3e4;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(230, 138, 30, 0.08), transparent 45%),
+    linear-gradient(180deg, #faf3e4 0%, #f3e4c8 100%);
+  color: #2c050a;
+}
+
+/* Paithani-inspired geometric zari border strip */
+.heritage-paithani-band {
+  height: 10px;
+  width: 100%;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #d4af37 0px,
+    #d4af37 8px,
+    #6b0f1a 8px,
+    #6b0f1a 12px,
+    #e68a1e 12px,
+    #e68a1e 18px,
+    #6b0f1a 18px,
+    #6b0f1a 22px
+  );
+  opacity: 0.85;
+}
+
+.heritage-mandir-arch {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+  border-bottom-left-radius: 14px;
+  border-bottom-right-radius: 14px;
+}
+
+.heritage-gold-text {
+  background: linear-gradient(120deg, #d4af37 0%, #f9e7aa 50%, #e68a1e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

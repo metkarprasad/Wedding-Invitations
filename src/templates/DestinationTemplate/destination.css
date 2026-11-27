@@ -1,0 +1,21 @@
+/* Template 5: Luxury Destination Wedding — Champagne, Ivory, Dusty Rose, Peach, Rose Gold & Beige */
+
+.destination-canvas {
+  background-color: #fcf9f4;
+  color: #382628;
+}
+
+.destination-champagne {
+  background-color: #f3ece1;
+}
+
+.destination-beige {
+  background-color: #e8dfd1;
+}
+
+.destination-rosegold-text {
+  background: linear-gradient(130deg, #5c3236 0%, #c98c90 52%, #b07364 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}

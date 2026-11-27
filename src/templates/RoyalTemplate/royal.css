@@ -1,0 +1,28 @@
+/* Royal Heritage Marathi Wedding Template — Burgundy, Antique Gold & Palace Ivory */
+
+.royal-canvas {
+  background-color: #2b060d;
+  color: #faf3e4;
+}
+
+.royal-ivory-band {
+  background-color: #faf3e4;
+  background-image:
+    radial-gradient(circle at 80% 15%, rgba(212, 175, 55, 0.12), transparent 48%),
+    linear-gradient(180deg, #faf3e4 0%, #f3e6ce 100%);
+  color: #2c070e;
+}
+
+.royal-arch-frame {
+  border-top-left-radius: 9999px;
+  border-top-right-radius: 9999px;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+}
+
+.royal-gold-gradient-text {
+  background: linear-gradient(125deg, #d4af37 0%, #faeaad 48%, #c79828 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
