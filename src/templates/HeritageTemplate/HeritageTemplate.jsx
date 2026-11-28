@@ -476,15 +476,13 @@ export default function HeritageTemplate({ data }) {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.15 }}
                   transition={{ duration: 0.7, delay: prefersReduced ? 0 : idx * 0.1 }}
-                  className={`relative pl-14 sm:pl-0 sm:w-[45%] ${
-                    isLeft ? 'sm:mr-auto sm:text-right' : 'sm:ml-auto sm:text-left'
-                  }`}
+                  className={`relative pl-14 sm:pl-0 sm:w-[45%] ${isLeft ? 'sm:mr-auto sm:text-right' : 'sm:ml-auto sm:text-left'
+                    }`}
                 >
                   <span
                     aria-hidden="true"
-                    className={`absolute top-1 left-5 -translate-x-1/2 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#D4AF37] bg-[#6B0F1A] text-[#F6DF9B] ${
-                      isLeft ? 'sm:left-[calc(100%+11.1%)]' : 'sm:left-[-11.1%]'
-                    }`}
+                    className={`absolute top-1 left-5 -translate-x-1/2 flex h-9 w-9 items-center justify-center rounded-full border-2 border-[#D4AF37] bg-[#6B0F1A] text-[#F6DF9B] ${isLeft ? 'sm:left-[calc(100%+11.1%)]' : 'sm:left-[-11.1%]'
+                      }`}
                   >
                     <CeremonyEmblem id={ev.id} className="w-5 h-5" />
                   </span>

@@ -221,7 +221,7 @@ export const templateCatalog = [
     englishLabel: 'Maharashtrian Heritage Wedding',
     tagline: 'शाही लाल, गडद मरून, केशरी आणि पैठणी जरतारी काठांमधील सनई व स्वयंचलित निमंत्रण.',
     palette: ['#6B0F1A', '#D4AF37', '#FAF3E4'],
-    previewPhoto: '/images/peshwa-wada.jpg',
+    previewPhoto: '/images/anushVirat.jpg',
     highlights: ['गणेश वंदन कव्हर व सनई वादन', 'शनिवारवाडा व पैठणी काठ सजावट', 'स्वयंचलित सादरीकरण प्रवास'],
   },
   {

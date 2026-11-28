@@ -13,7 +13,7 @@ export const demoCatalog = [
     marathiName: 'शाही मराठमोळा विवाह',
     description:
       'Deep burgundy, antique gold, and palace architecture with Peshwai arch reveals and traditional Patrika styling.',
-    sampleCouple: 'चि. सौ. कां. प्रिया & चि. आदित्य',
+    sampleCouple: 'चि. सौ. कां. अनुष्का & चि. विराट',
     previewImage: '/images/bride-maharashtrian.jpg',
     qrFilename: 'qr-demo-royal-marathi.png',
     palette: ['#3E0A14', '#D4AF37', '#FAF3E4'],
@@ -50,7 +50,7 @@ export const demoCatalog = [
     description:
       'Royal red, maroon, saffron, Paithani borders, animated Ganesh motif, and Shaniwar Wada Peshwa heritage.',
     sampleCouple: 'चि. सौ. कां. प्रिया & चि. आदित्य',
-    previewImage: '/images/peshwa-wada.jpg',
+    previewImage: '/images/anushVirat.jpg',
     qrFilename: 'qr-demo-maharashtrian-heritage.png',
     palette: ['#6B0F1A', '#E68A1E', '#FAF3E4'],
   },
