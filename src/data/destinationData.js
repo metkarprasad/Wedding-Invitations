@@ -59,7 +59,7 @@ export const destinationData = {
     gallery: [
       {
         id: 'gal-1',
-        src: '/images/couple-maharashtrian.jpg',
+        src: 'public\images\anushVirat.jfif',
         caption: 'मुंडावळ्या आणि स्मितहास्याचा गोड क्षण',
         objectPosition: 'center 20%',
       },
@@ -77,7 +77,7 @@ export const destinationData = {
       },
       {
         id: 'gal-4',
-        src: '/images/couple-ceremony.jpg',
+        src: '/images/AnshuVirat.pdf',
         caption: 'सप्तपदीच्या वचनांची सोनेरी गाठ',
         objectPosition: 'center 16%',
       },
